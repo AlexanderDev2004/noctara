@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Pale Mimic illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07070c"/>
+      <stop offset="55%" stop-color="#151320"/>
+      <stop offset="100%" stop-color="#07070b"/>
+    </linearGradient>
+    <radialGradient id="pulse" cx="50%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#d6d9ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <ellipse cx="450" cy="320" rx="300" ry="220" fill="url(#pulse)" filter="url(#blur)"/>
+  <path d="M360 250 C360 200 400 160 450 160 C500 160 540 200 540 250 C540 290 518 322 500 350 C475 386 467 415 450 460 C433 415 425 386 400 350 C382 322 360 290 360 250 Z" fill="#d7d4e2" fill-opacity="0.2"/>
+  <path d="M320 420 C320 340 370 290 450 290 C530 290 580 340 580 420 C580 510 530 620 450 760 C370 620 320 510 320 420 Z" fill="#13111a"/>
+  <circle cx="420" cy="410" r="8" fill="#ede9ff"/>
+  <circle cx="480" cy="410" r="8" fill="#ede9ff"/>
+  <path d="M420 468 C435 490 465 490 480 468" stroke="#a796c5" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

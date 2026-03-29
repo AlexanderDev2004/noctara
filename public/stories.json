@@ -1,0 +1,140 @@
+[
+  {
+    "id": "story-001",
+    "title": "Footsteps Under Blackwater Pier",
+    "author": "Mara Keene",
+    "excerpt": "The dock cameras show no one there, but every midnight the planks creak in a slow circle around my boat. The harbor dogs start growling at empty water exactly thirteen minutes before it begins.",
+    "content": [
+      "I inherited berth twenty-one from my father, and the old men at the marina said that alone should be warning enough. The wood under that section of pier is darker than the rest, as if it never dries. I laughed until the first week I stayed overnight and heard footsteps circling my hull after midnight.",
+      "The sound is patient. It starts at the gangway, then loops around me in perfect rhythm, always stopping beside the starboard ladder. When I flash a light, the water is empty and flat, but the rope lines keep twitching as if someone is leaning their weight against the boat. The harbor dogs all point at the same patch of dark and refuse to come closer.",
+      "Last Friday I poured flour across the planks before sunset. At 12:17 a.m. the steps began, and by morning the flour was marked with wet prints that started nowhere and ended nowhere. No heel, no toe, just pressed ovals in pairs, like something remembering how to walk."
+    ],
+    "tags": ["harbor", "audio", "night-watch"],
+    "location": {
+      "city": "Blackwater",
+      "region": "South Coast"
+    },
+    "submittedAt": "2026-03-11T23:40:00.000Z",
+    "commentCount": 64,
+    "votes": {
+      "real": 62,
+      "fiction": 18,
+      "unexplained": 41
+    }
+  },
+  {
+    "id": "story-002",
+    "title": "The Third Voice on Channel 9",
+    "author": "Elias Rowe",
+    "excerpt": "Two dispatchers were on shift, but radio logs keep replaying a whisper giving street names no one called in. Every location was empty when patrol arrived, except for wet footprints leading nowhere.",
+    "content": [
+      "I work midnight dispatch, and there were only two of us in the room when Channel 9 started picking up a third voice. It was not loud. It sounded like someone whispering from behind a wall, reading addresses in a calm, almost bored tone. None of those calls were logged by any unit.",
+      "We sent patrol anyway. Every location was clear, lights off, no witnesses, no callers. On the fourth address officers found a set of wet prints crossing dry asphalt and fading before they reached the sidewalk. No rain that night. No open hydrants. Just footprints with no arrival and no exit.",
+      "When I replayed the recording at home, I noticed the whisper says each address twelve seconds before it appears on my screen. I checked old city maps and realized the streets belong to a neighborhood demolished forty years ago for flood control."
+    ],
+    "tags": ["radio", "dispatch", "evidence-log"],
+    "location": {
+      "city": "Ashfield",
+      "region": "Northmoor"
+    },
+    "submittedAt": "2026-03-18T02:13:00.000Z",
+    "commentCount": 91,
+    "votes": {
+      "real": 47,
+      "fiction": 29,
+      "unexplained": 52
+    }
+  },
+  {
+    "id": "story-003",
+    "title": "Cold Handprint in the Projection Booth",
+    "author": "Jun Park",
+    "excerpt": "The theater closed years ago, but each Friday a fresh handprint appears on the inside of the locked booth glass. Security powder shows five fingers, then six, depending on the frame you capture.",
+    "content": [
+      "I maintain old properties for the council, including the Red Monarch Theater. The projection booth was sealed after a fire, and only I have the key now. Every Friday, when I open the upstairs hall, there is a clean handprint on the inside of the booth glass. The lock is intact every time.",
+      "I dusted the pane with fluorescent powder to catch detail. Under blue light, the print looked human for one second, then shifted in the camera frame to show a sixth fingertip near the thumb. I blamed lens distortion until I saw the same mismatch with two different cameras.",
+      "I tried leaving a note inside the booth: WHO ARE YOU? The next morning the handprint was there again, and below it, in powder streaks I did not make, was a single word: WAIT."
+    ],
+    "tags": ["abandoned", "forensics", "film"],
+    "location": {
+      "city": "Hollow Ridge",
+      "region": "Eastern Vale"
+    },
+    "submittedAt": "2026-03-22T19:05:00.000Z",
+    "commentCount": 73,
+    "votes": {
+      "real": 38,
+      "fiction": 24,
+      "unexplained": 57
+    }
+  },
+  {
+    "id": "story-004",
+    "title": "No Reflection in Ward C",
+    "author": "Nadia Sol",
+    "excerpt": "During cleanup rounds, mirrors in Ward C reflect every nurse except one patient bed. The bed's chart has no name, only a date that changes each sunrise.",
+    "content": [
+      "Ward C has been closed since winter, but we still rotate sanitation checks through the old hall to stay compliant. On my second week, I noticed every mirror reflected the nurses, carts, and IV stands, except bed C-14. In the reflection there is simply empty floor where the bed should be.",
+      "The physical bed is there. You can touch it. You can bump into it in the dark. But in polished surfaces it disappears like a hole cut from the room. The patient chart clipped at the foot has no name and no barcode, only a handwritten date that changes every sunrise.",
+      "I took a photo before dawn to prove it. By noon the date in my photo had changed too, as if the image updated itself while saved on my phone. IT reported no tampering and told me to log overtime, not anomalies."
+    ],
+    "tags": ["hospital", "mirror", "timeline"],
+    "location": {
+      "city": "Ravenhill",
+      "region": "West March"
+    },
+    "submittedAt": "2026-03-24T04:51:00.000Z",
+    "commentCount": 58,
+    "votes": {
+      "real": 34,
+      "fiction": 44,
+      "unexplained": 39
+    }
+  },
+  {
+    "id": "story-005",
+    "title": "Static Choir Beneath the Overpass",
+    "author": "Tomas Vire",
+    "excerpt": "Commuters recorded a low choir inside rush-hour traffic noise. Spectral analysis reveals layered voices repeating old district names erased from city records.",
+    "content": [
+      "My route passes under the Grayline Overpass every night at 7:40 p.m. Last month people started stopping under it with phones out, convinced they could hear singing in the traffic static. At first I thought it was wind in the steel joints, until I captured it myself on a field recorder.",
+      "When I ran the file through a spectrum analyzer, the static separated into stacked vocal bands, too clean to be random noise. The voices are not in sync and do not sound human-breathed. They repeat the same three district names, all of which were removed from official maps after the tunnel collapse.",
+      "I played the audio in my apartment after midnight. The hall lights outside my door switched off one by one, exactly matching the pauses in the choir, until the building went silent except for the final name. It was my street."
+    ],
+    "tags": ["audio", "city-archive", "signal"],
+    "location": {
+      "city": "Greywake",
+      "region": "Inner Belt"
+    },
+    "submittedAt": "2026-03-26T21:34:00.000Z",
+    "commentCount": 112,
+    "votes": {
+      "real": 56,
+      "fiction": 21,
+      "unexplained": 67
+    }
+  },
+  {
+    "id": "story-006",
+    "title": "The Lantern That Walks Ahead",
+    "author": "Harper Quinn",
+    "excerpt": "Hikers on the old quarry trail keep following a moving lantern that never turns around. Drone footage shows no person carrying it, only light drifting above the ground.",
+    "content": [
+      "The old quarry trail was reopened for spring, and the first three groups all reported seeing a lantern twenty paces ahead of them after sunset. It moves at walking speed, never faster, never slower, and never lets anyone close the distance. Every witness says they felt relieved when they saw it, then uneasy when it stayed exactly out of reach.",
+      "I flew a drone above the path and tracked the light for nineteen minutes. The infrared feed shows no body, no heat bloom, no gear, only a suspended point moving along the switchbacks as if someone invisible was carrying it. When the battery died, the lantern stopped and faced the camera, though there was no face to see.",
+      "The next morning I found my trail map on the porch with a new route drawn in black ink, one that does not exist on any survey. At the bottom someone had written, in neat block letters, DO NOT WALK WHEN IT STOPS."
+    ],
+    "tags": ["quarry", "trail", "drone-footage"],
+    "location": {
+      "city": "Moonfall",
+      "region": "Stone Reach"
+    },
+    "submittedAt": "2026-03-28T00:18:00.000Z",
+    "commentCount": 45,
+    "votes": {
+      "real": 31,
+      "fiction": 27,
+      "unexplained": 63
+    }
+  }
+]

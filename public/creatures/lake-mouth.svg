@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Lake Mouth illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05080d"/>
+      <stop offset="56%" stop-color="#0d1a24"/>
+      <stop offset="100%" stop-color="#06070c"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="20%" r="46%">
+      <stop offset="0%" stop-color="#99d9f0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <ellipse cx="455" cy="300" rx="300" ry="180" fill="url(#moon)" filter="url(#blur)"/>
+  <path d="M100 780 C230 700 350 720 450 760 C540 798 680 824 800 760 V1200 H100 Z" fill="#09101a"/>
+  <ellipse cx="455" cy="750" rx="210" ry="95" fill="#132031"/>
+  <path d="M270 745 C325 700 385 675 455 675 C525 675 585 700 640 745 C575 800 520 820 455 820 C390 820 335 800 270 745 Z" fill="#1f3856"/>
+  <path d="M330 742 C365 725 405 716 455 716 C505 716 545 725 580 742 C548 766 510 778 455 778 C400 778 362 766 330 742 Z" fill="#091422"/>
+  <ellipse cx="455" cy="1035" rx="300" ry="90" fill="#5ea5c5" fill-opacity="0.2" filter="url(#blur)"/>
+</svg>

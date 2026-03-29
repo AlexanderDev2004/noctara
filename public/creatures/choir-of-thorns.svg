@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Choir of Thorns illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#09070c"/>
+      <stop offset="57%" stop-color="#1b1020"/>
+      <stop offset="100%" stop-color="#07070a"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#bc4e78" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <ellipse cx="450" cy="340" rx="330" ry="230" fill="url(#bloom)" filter="url(#blur)"/>
+  <path d="M450 180 C390 250 360 330 360 430 C360 560 415 665 450 760 C485 665 540 560 540 430 C540 330 510 250 450 180 Z" fill="#170f19"/>
+  <path d="M140 920 C240 830 320 780 450 760 C580 780 660 830 760 920" stroke="#3b1d2e" stroke-width="18" fill="none"/>
+  <path d="M220 860 L140 920 L230 940 Z M330 805 L275 870 L360 885 Z M570 805 L625 870 L540 885 Z M680 860 L760 920 L670 940 Z" fill="#7c3553" fill-opacity="0.56"/>
+  <circle cx="425" cy="390" r="8" fill="#f2bfd3"/>
+  <circle cx="475" cy="390" r="8" fill="#f2bfd3"/>
+</svg>
